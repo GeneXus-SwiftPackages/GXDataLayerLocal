@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXDataLayerLocalWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXDataLayerLocalWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXDataLayerLocal",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXDataLayerLocal-5.0.0.xcframework.zip",
-			checksum: "a9c4f242036d205869d546bacff4ab3f14bc13eb7a45f261c8d221be2cd6fd55"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXDataLayerLocal-5.0.4.xcframework.zip",
+			checksum: "7bc30530dc0398e90f79779c4d4a394208d63b3313dcfab23e1805d22fe3b708"
 		)
 	]
 )
